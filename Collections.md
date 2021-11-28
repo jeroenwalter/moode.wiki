@@ -1,4 +1,4 @@
-# Purpose:
+# Purpose
 To allow moOde to operate on a selectable subset of the MPD library.
 
 # Why?
