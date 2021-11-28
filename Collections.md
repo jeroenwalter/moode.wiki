@@ -6,7 +6,6 @@ I have a large library, consisting of several (i.m.o.) disjunct sub-libraries, t
 For instance, when browsing the albums list, when I'm not in the mood for classical or jazz music, I don't want to see any classical or jazz album scrolling by.
 I also don't want to search as I don't know yet what I want to listen to, I'm more of a discover-some-music-while-scrolling guy.
 I may also have a set of favorite albums, or rather, multiple sets of favorite albums. 
-For instance, suppose I want music from Jean-Michel Jarre and the Beatles and 
 I also don't want to pollute the music files with extra tag information for the purpose of filtering files based on for example a comment field, as that is too inflexible.
 
 # Implementation
