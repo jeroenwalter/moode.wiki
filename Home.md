@@ -4,7 +4,7 @@ I intend to work on some new features and maybe also improve the current moOde c
 
 New features:
 
-[[Collections]]
+[[Collections]] : allow moOde to operate on a selectable subset of the MPD library.
 
 
 
